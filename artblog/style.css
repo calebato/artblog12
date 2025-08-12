@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    
+}
+
+.navigation ul li a {
+    color: yellow;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 30px;
+}
